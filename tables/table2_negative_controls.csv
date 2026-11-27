@@ -1,0 +1,4 @@
+Stream,Stream_ID,N_total,N_HRV_qual,N_RANSAC_inliers,r_obs_min_kpc,r_obs_max_kpc,Obs_Pct_Sub_McM17,Regime_McM17,Regime_MW14,Bar_Perturbed_McM17,Bar_Perturbed_MW14,RA_anchor_deg,Dec_anchor_deg,d_anchor_kpc,pmRA_anchor,pmDE_anchor,HRV_anchor_kms,r_peri_McM17,r_apo_McM17,L_orb_McM17,z_max_McM17,r3D_crit_McM17,Rcyl_crit_McM17,absz_crit_McM17,sigma_r10_McM17,t_cross_McM17_Myr,r_peri_MW14,r_apo_MW14,L_orb_MW14,r3D_crit_MW14,sigma_r10_MW14
+Stream_16,16,1006,30,17,6.152,7.615,0.0,NEGATIVE_CONTROL,NEGATIVE_CONTROL,False,False,198.797,-28.1799,4.35,-9.412,-8.717,214.08,1.809,7.379,5.57,2.546,,,,,,2.189,6.926,4.737,,
+Stream_24,24,84,7,4,8.574,14.616,2.4,NEGATIVE_CONTROL,BLIND_FORECAST,True,False,258.768,44.1679,9.4,-4.795,-0.663,-121.12,0.73,11.535,10.805,11.294,,,,,,1.386,11.407,10.021,10.96,1.096
+Stream_26,26,276,13,12,5.791,6.3,0.0,NEGATIVE_CONTROL,NEGATIVE_CONTROL,False,False,265.9171,-53.5815,2.45,3.152,-17.494,18.12,2.451,6.407,3.957,3.103,,,,,,2.136,6.248,4.111,,
