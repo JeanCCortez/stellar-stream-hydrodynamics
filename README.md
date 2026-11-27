@@ -1,5 +1,7 @@
 # Stellar Stream Hydrodynamics: Pre-Registered 3D Forecasts for Gaia DR4 and LSST (`v2.0-preDR4`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24573927.svg)](https://doi.org/10.5281/zenodo.24573927)
+
 This repository archives the fully reproducible, 1-to-1 synchronized Python audit pipeline, machine-readable CSV outputs, and publication figures supporting the pre-registered research article:
 
 > **Deterministic Morphological Forecasts for Galactic Stellar Streams: A Universal Hydrodynamic Limit Signature for Upcoming LSST and Gaia Observations**  
@@ -115,3 +117,24 @@ python 7_dr3_stress_test_ibata2024.py
 - **Gaia EDR3 STREAMFINDER Catalog:** Ibata, R., Malhan, K., Martin, N., et al. 2021, *ApJ*, 914, 123
 - **Gaia DR3 STREAMFINDER Atlas:** Ibata, R., Malhan, K., Tenachi, W., et al. 2024, *ApJ*, 967, 89
 - **Galactic Potentials & Orbital Integration:** McMillan, P. J. 2017, *MNRAS*, 465, 76; Bovy, J. 2015, *ApJS*, 216, 29 (`galpy`)
+
+---
+
+## Citation
+
+If you use these forecasts, audit scripts, or validation tables, please cite the pre-registered manuscript (`v2.0-preDR4`):
+
+> Cortez, J. C. (2026). *Deterministic Morphological Forecasts for Galactic Stellar Streams: A Universal Hydrodynamic Limit Signature for Upcoming LSST and Gaia Observations* (Version 2.0-preDR4). Zenodo. https://doi.org/10.5281/zenodo.24573927
+
+```bibtex
+@misc{Cortez2026_v2,
+  author       = {Cortez, Jean Coutinho},
+  title        = {{Deterministic Morphological Forecasts for Galactic Stellar Streams: A Universal Hydrodynamic Limit Signature for Upcoming LSST and Gaia Observations}},
+  month        = nov,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {2.0-preDR4},
+  doi          = {10.5281/zenodo.24573927},
+  url          = {[https://doi.org/10.5281/zenodo.24573927](https://doi.org/10.5281/zenodo.24573927)}
+}
+```
